@@ -161,26 +161,9 @@ python -m attribution_analysis.channel_analysis
 | CPA | 花费 / 转化数 | 获客成本 |
 | ROAS | 收入 / 花费 | 广告支出回报率 |
 | ROI | (收入×毛利率-花费) / 花费 | 投资回报率 |
-
 ---
 
-## 八、面试常考 Q&A
-
-**Q1：为什么需要多种归因模型？**
-A：不同业务场景适合不同模型。首次触点适合品牌推广，末次触点适合效果广告，U型适合平衡场景，Markov 适合数据驱动决策。
-
-**Q2：Markov Chain 归因的原理是什么？**
-A：通过构建用户路径转移矩阵，计算移除某渠道后整体转化概率的下降幅度，作为该渠道的移除效应，最后归一化为归因分数。
-
-**Q3：ROAS 和 ROI 的区别？**
-A：ROAS = 收入/花费，衡量广告本身的效率；ROI = (收入×毛利率-花费)/花费，衡量整体投资回报，考虑了成本。
-
-**Q4：如何判断渠道是否值得投入？**
-A：一般 ROAS > 1 为盈亏平衡，ROAS > 3 为优秀。但需结合业务特点和战略目标综合判断。
-
----
-
-## 九、后续扩展方向
+## 八、后续扩展方向
 
 1. **Shapley Value 归因**：基于博弈论的公平归因方法
 2. **营销组合模型 (MMM)**：量化渠道间协同效应
@@ -189,7 +172,7 @@ A：一般 ROAS > 1 为盈亏平衡，ROAS > 3 为优秀。但需结合业务特
 
 ---
 
-## 十、参考资源
+## 九、参考资源
 
 - [House of Martech - Markov Chain Attribution](https://houseofmartech.com/blog/building-custom-attribution-models-with-sql-and-python)
 - [PPC Marketing Hub - Python Attribution Tools](https://www.ppcmarketinghub.com/blog/python-tools-cross-platform-attribution-modeling/)
