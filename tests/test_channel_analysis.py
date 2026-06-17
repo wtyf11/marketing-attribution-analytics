@@ -33,7 +33,7 @@ class TestChannelAnalyzer:
         assert isinstance(funnel, dict)
         assert 'impressions' in funnel
         assert 'clicks' in funnel
-        assert 'conversions' in funnel
+        assert 'converted_users' in funnel
 
     def test_optimize_budget(self, sample_data):
         """测试预算优化"""

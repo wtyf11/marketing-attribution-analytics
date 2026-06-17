@@ -22,6 +22,7 @@ from attribution_analysis.data_generator import MarketingDataGenerator
 from attribution_analysis.attribution_models import AttributionModels
 from attribution_analysis.channel_analysis import ChannelAnalyzer
 from attribution_analysis.visualization import AttributionVisualizer
+from attribution_analysis.sql_runner import SQLRunner
 
 
 class AttributionPipeline:
@@ -59,7 +60,7 @@ class AttributionPipeline:
         print("  完成 6 种归因模型计算")
 
         # 3. 渠道分析
-        print("\n[Step 3/5] 分析渠道效果...")
+        print("\n[Step 3/6] 分析渠道效果...")
         self.analyzer = ChannelAnalyzer(self.data['touchpoints'], self.data['spend'])
         self.results['channel_metrics'] = self.analyzer.calculate_basic_metrics().to_dict('records')
         self.results['funnel_analysis'] = self.analyzer.analyze_funnel()
@@ -67,8 +68,16 @@ class AttributionPipeline:
         self.results['summary'] = self.analyzer.get_summary()
         print("  完成渠道 ROI 和漏斗分析")
 
-        # 4. 可视化
-        print("\n[Step 4/5] 生成可视化图表...")
+        # 4. SQL 查询
+        print("\n[Step 4/6] 执行 SQL 查询...")
+        self.sql_runner = SQLRunner()
+        self.sql_runner.create_tables(self.data['touchpoints'], self.data['spend'])
+        sql_results = self.sql_runner.export_results(output_dir=os.path.join(self.output_dir, 'sql_results'))
+        self.results['sql_results'] = {k: v.to_dict('records') for k, v in sql_results.items()}
+        print(f"  完成 7 个 SQL 查询")
+
+        # 5. 可视化
+        print("\n[Step 5/6] 生成可视化图表...")
         self.visualizer = AttributionVisualizer(output_dir=os.path.join(self.output_dir, 'charts'))
         chart_paths = self.visualizer.generate_all_charts(
             self.models.run_all_models(),
@@ -80,8 +89,8 @@ class AttributionPipeline:
         self.results['chart_paths'] = chart_paths
         print(f"  生成了 {len(chart_paths)} 张图表")
 
-        # 5. 业务报告
-        print("\n[Step 5/5] 生成业务报告...")
+        # 6. 业务报告
+        print("\n[Step 6/6] 生成业务报告...")
         report_path = self._generate_report()
         print(f"  报告已生成: {report_path}")
 

@@ -29,6 +29,7 @@
 | **ROI 完整分析** | ROAS、CPA、CTR、CVR 全覆盖 |
 | **预算优化算法** | 基于 ROAS 阈值的自动化预算建议 |
 | **交互式看板** | Streamlit 6 Tab 完整分析 |
+| **SQL 查询** | 7 个业务查询，覆盖渠道效果、用户路径、转化分析 |
 
 ---
 
@@ -46,7 +47,11 @@ marketing-attribution-analytics/
 │   ├── attribution_models.py # 6 种归因模型
 │   ├── channel_analysis.py  # 渠道 ROI 分析
 │   ├── visualization.py     # 可视化（桑基图/热力图）
+│   ├── sql_runner.py        # SQL 查询执行器
 │   └── run_pipeline.py      # 主流程脚本
+│
+├── sql/                    # SQL 查询文件
+│   └── queries.sql         # 7 个业务查询
 │
 ├── dashboard/               # 看板层
 │   └── app.py              # Streamlit 交互看板

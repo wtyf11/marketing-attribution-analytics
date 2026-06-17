@@ -98,8 +98,9 @@ class AttributionVisualizer:
         """
         # 获取转化用户的路径
         converted = touchpoints_df[touchpoints_df['is_conversion'] == True]
-        journeys = converted.groupby('user_id').apply(
-            lambda x: ' > '.join(x.sort_values('touch_order')['channel'].tolist())
+        journeys = converted.groupby('user_id', group_keys=False).apply(
+            lambda x: ' > '.join(x.sort_values('touch_order')['channel'].tolist()),
+            include_groups=False
         ).value_counts().head(10)
 
         # 构建桑基图数据

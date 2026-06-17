@@ -88,18 +88,18 @@
       "【Search Ads】马尔可夫链归因最高(100.0%)：该渠道是转化路径的关键节点，应重点投入"
     ]
   },
-  "channel_metrics": "[{'channel': np.str_('Affiliate'), 'touchpoints': 3543, 'conversions': 185, 'revenue': 103319.48424260983, 'reach_users': 2672, 'spend': 199715.0, 'clicks': 3543, 'impressions': 105070, 'ctr': 0.03372037689159608, 'cvr': 0.052215636466271524, 'cpa': 1079.5405405405406, 'roas': 0.5173346230508967, 'avg_order_value': 558.4836986087018, 'profit': 51659.74212130492, 'net_profit': -148055.2578786951, 'roi': -0.7413326884745517}, {'channel': np.str_('Content'), 'touchpoints': 4266, 'conversions': 133, 'revenue': 69872.30638657825, 'reach_users': 3554, 'spend': 182000.0, 'clicks': 4266, 'impressions': 127087, 'ctr': 0.03356755608362775, 'cvr': 0.031176746366619785, 'cpa': 1368.421052631579, 'roas': 0.3839137713548255, 'avg_order_value': 525.3556871171297, 'profit': 34936.15319328912, 'net_profit': -147063.84680671088, 'roi': -0.8080431143225872}, {'channel': np.str_('Direct'), 'touchpoints': 3629, 'conversions': 339, 'revenue': 176434.75717546235, 'reach_users': 2787, 'spend': 0.0, 'clicks': 3629, 'impressions': 118164, 'ctr': 0.03071155343421008, 'cvr': 0.09341416368145494, 'cpa': 0.0, 'roas': 0.0, 'avg_order_value': 520.4565108420718, 'profit': 88217.37858773117, 'net_profit': 88217.37858773117, 'roi': 0.0}, {'channel': np.str_('Email'), 'touchpoints': 2561, 'conversions': 215, 'revenue': 121589.83620012974, 'reach_users': 2189, 'spend': 46268.3, 'clicks': 2561, 'impressions': 79914, 'ctr': 0.03204695047175714, 'cvr': 0.08395158141351035, 'cpa': 215.20139534883722, 'roas': 2.62792962352474, 'avg_order_value': 565.5341218610686, 'profit': 60794.91810006487, 'net_profit': 14526.618100064865, 'roi': 0.31396481176237}, {'channel': np.str_('Organic'), 'touchpoints': 3317, 'conversions': 108, 'revenue': 62345.806078514666, 'reach_users': 2815, 'spend': 0.0, 'clicks': 3317, 'impressions': 98328, 'ctr': 0.033734033032300055, 'cvr': 0.03255954175459753, 'cpa': 0.0, 'roas': 0.0, 'avg_order_value': 577.2759822084691, 'profit': 31172.903039257333, 'net_profit': 31172.903039257333, 'roi': 0.0}, {'channel': np.str_('Search Ads'), 'touchpoints': 6366, 'conversions': 283, 'revenue': 158507.6300285181, 'reach_users': 5033, 'spend': 470915.0, 'clicks': 6366, 'impressions': 185036, 'ctr': 0.034404115955814, 'cvr': 0.04445491674520892, 'cpa': 1664.0106007067138, 'roas': 0.33659499066395865, 'avg_order_value': 560.0976326096046, 'profit': 79253.81501425905, 'net_profit': -391661.1849857409, 'roi': -0.8317025046680206}, {'channel': np.str_('Social Ads'), 'touchpoints': 4227, 'conversions': 97, 'revenue': 50591.3039506044, 'reach_users': 3583, 'spend': 280608.6, 'clicks': 4227, 'impressions': 126024, 'ctr': 0.03354123024185869, 'cvr': 0.02294771705701443, 'cpa': 2892.8721649484532, 'roas': 0.18029135226291854, 'avg_order_value': 521.5598345423134, 'profit': 25295.6519753022, 'net_profit': -255312.94802469778, 'roi': -0.9098543238685407}]",
+  "channel_metrics": "[{'channel': np.str_('Affiliate'), 'touchpoints': 3543, 'conversions': 185, 'revenue': 103319.48424260983, 'reach_users': 2672, 'spend': 199715.0, 'clicks': 3543, 'impressions': 104947, 'ctr': 0.03375989785320209, 'cvr': 0.052215636466271524, 'cpa': 1079.5405405405406, 'roas': 0.5173346230508967, 'avg_order_value': 558.4836986087018, 'profit': 51659.74212130492, 'net_profit': -148055.2578786951, 'roi': -0.7413326884745517}, {'channel': np.str_('Content'), 'touchpoints': 4266, 'conversions': 133, 'revenue': 69872.30638657825, 'reach_users': 3554, 'spend': 182000.0, 'clicks': 4266, 'impressions': 127051, 'ctr': 0.03357706747684001, 'cvr': 0.031176746366619785, 'cpa': 1368.421052631579, 'roas': 0.3839137713548255, 'avg_order_value': 525.3556871171297, 'profit': 34936.15319328912, 'net_profit': -147063.84680671088, 'roi': -0.8080431143225872}, {'channel': np.str_('Direct'), 'touchpoints': 3629, 'conversions': 339, 'revenue': 176434.75717546235, 'reach_users': 2787, 'spend': 0.0, 'clicks': 3629, 'impressions': 118268, 'ctr': 0.03068454696113911, 'cvr': 0.09341416368145494, 'cpa': 0.0, 'roas': 0.0, 'avg_order_value': 520.4565108420718, 'profit': 88217.37858773117, 'net_profit': 88217.37858773117, 'roi': 0.0}, {'channel': np.str_('Email'), 'touchpoints': 2561, 'conversions': 215, 'revenue': 121589.83620012974, 'reach_users': 2189, 'spend': 46268.3, 'clicks': 2561, 'impressions': 80037, 'ctr': 0.03199770106325824, 'cvr': 0.08395158141351035, 'cpa': 215.20139534883722, 'roas': 2.62792962352474, 'avg_order_value': 565.5341218610686, 'profit': 60794.91810006487, 'net_profit': 14526.618100064865, 'roi': 0.31396481176237}, {'channel': np.str_('Organic'), 'touchpoints': 3317, 'conversions': 108, 'revenue': 62345.806078514666, 'reach_users': 2815, 'spend': 0.0, 'clicks': 3317, 'impressions': 98433, 'ctr': 0.033698048418721364, 'cvr': 0.03255954175459753, 'cpa': 0.0, 'roas': 0.0, 'avg_order_value': 577.2759822084691, 'profit': 31172.903039257333, 'net_profit': 31172.903039257333, 'roi': 0.0}, {'channel': np.str_('Search Ads'), 'touchpoints': 6366, 'conversions': 283, 'revenue': 158507.6300285181, 'reach_users': 5033, 'spend': 470915.0, 'clicks': 6366, 'impressions': 185220, 'ctr': 0.0343699384515711, 'cvr': 0.04445491674520892, 'cpa': 1664.0106007067138, 'roas': 0.33659499066395865, 'avg_order_value': 560.0976326096046, 'profit': 79253.81501425905, 'net_profit': -391661.1849857409, 'roi': -0.8317025046680206}, {'channel': np.str_('Social Ads'), 'touchpoints': 4227, 'conversions': 97, 'revenue': 50591.3039506044, 'reach_users': 3583, 'spend': 280608.6, 'clicks': 4227, 'impressions': 126057, 'ctr': 0.03353244960613056, 'cvr': 0.02294771705701443, 'cpa': 2892.8721649484532, 'roas': 0.18029135226291854, 'avg_order_value': 521.5598345423134, 'profit': 25295.6519753022, 'net_profit': -255312.94802469778, 'roi': -0.9098543238685407}]",
   "funnel_analysis": {
-    "impressions": "839623",
+    "impressions": "840013",
     "clicks": "27909",
     "touchpoints": 27909,
     "reach_users": 10000,
     "converted_users": 1360,
-    "ctr": 0.033239918391944956,
+    "ctr": 0.033224485811529106,
     "click_to_reach": 0.35830735605001973,
     "reach_to_convert": 0.136,
-    "overall_cv_rate": 0.0016197745893097258,
-    "by_channel": "      channel  impressions  clicks  touchpoints  reach_users  conversions\n0   Affiliate       105070    3543         3543         2672          185\n1  Search Ads       185036    6366         6366         5033          283\n2      Direct       118164    3629         3629         2787          339\n3  Social Ads       126024    4227         4227         3583           97\n4       Email        79914    2561         2561         2189          215\n5     Content       127087    4266         4266         3554          133\n6     Organic        98328    3317         3317         2815          108"
+    "overall_cv_rate": 0.0016190225627460528,
+    "by_channel": "      channel  impressions  clicks  touchpoints  reach_users  conversions\n0   Affiliate       104947    3543         3543         2672          185\n1  Search Ads       185220    6366         6366         5033          283\n2      Direct       118268    3629         3629         2787          339\n3  Social Ads       126057    4227         4227         3583           97\n4       Email        80037    2561         2561         2189          215\n5     Content       127051    4266         4266         3554          133\n6     Organic        98433    3317         3317         2815          108"
   },
   "budget_optimization": {
     "total_budget": 1179506.9,
@@ -169,13 +169,1074 @@
       "cvr": 0.09341416368145494
     },
     "funnel_metrics": {
-      "impressions": "839623",
+      "impressions": "840013",
       "clicks": "27909",
       "reach_users": 10000,
       "conversions": 1360,
-      "ctr": 0.033239918391944956,
-      "overall_cv_rate": 0.0016197745893097258
+      "ctr": 0.033224485811529106,
+      "overall_cv_rate": 0.0016190225627460528
     }
+  },
+  "sql_results": {
+    "Q1_渠道转化率": [
+      {
+        "channel": "Direct",
+        "total_users": 2787,
+        "conversions": 339,
+        "conversion_rate": 12.16
+      },
+      {
+        "channel": "Email",
+        "total_users": 2189,
+        "conversions": 215,
+        "conversion_rate": 9.82
+      },
+      {
+        "channel": "Affiliate",
+        "total_users": 2672,
+        "conversions": 185,
+        "conversion_rate": 6.92
+      },
+      {
+        "channel": "Search Ads",
+        "total_users": 5033,
+        "conversions": 283,
+        "conversion_rate": 5.62
+      },
+      {
+        "channel": "Organic",
+        "total_users": 2815,
+        "conversions": 108,
+        "conversion_rate": 3.84
+      },
+      {
+        "channel": "Content",
+        "total_users": 3554,
+        "conversions": 133,
+        "conversion_rate": 3.74
+      },
+      {
+        "channel": "Social Ads",
+        "total_users": 3583,
+        "conversions": 97,
+        "conversion_rate": 2.71
+      }
+    ],
+    "Q2_渠道ROI": [
+      {
+        "channel": "Email",
+        "total_spend": 46268.3,
+        "total_revenue": 121589.83620012974,
+        "roas": 2.63,
+        "cvr": 8.4
+      },
+      {
+        "channel": "Affiliate",
+        "total_spend": 199715.0,
+        "total_revenue": 103319.48424260983,
+        "roas": 0.52,
+        "cvr": 5.22
+      },
+      {
+        "channel": "Content",
+        "total_spend": 182000.0,
+        "total_revenue": 69872.30638657825,
+        "roas": 0.38,
+        "cvr": 3.12
+      },
+      {
+        "channel": "Search Ads",
+        "total_spend": 470915.0,
+        "total_revenue": 158507.6300285181,
+        "roas": 0.34,
+        "cvr": 4.45
+      },
+      {
+        "channel": "Social Ads",
+        "total_spend": 280608.6,
+        "total_revenue": 50591.3039506044,
+        "roas": 0.18,
+        "cvr": 2.29
+      },
+      {
+        "channel": "Organic",
+        "total_spend": 0.0,
+        "total_revenue": 62345.806078514666,
+        "roas": NaN,
+        "cvr": 3.26
+      },
+      {
+        "channel": "Direct",
+        "total_spend": 0.0,
+        "total_revenue": 176434.75717546235,
+        "roas": NaN,
+        "cvr": 9.34
+      }
+    ],
+    "Q3_触点顺序分析": [
+      {
+        "touch_order": 1,
+        "total_touches": 10000,
+        "conversions": 0,
+        "conversion_rate": 0.0
+      },
+      {
+        "touch_order": 2,
+        "total_touches": 7828,
+        "conversions": 0,
+        "conversion_rate": 0.0
+      },
+      {
+        "touch_order": 3,
+        "total_touches": 5413,
+        "conversions": 274,
+        "conversion_rate": 5.06
+      },
+      {
+        "touch_order": 4,
+        "total_touches": 3075,
+        "conversions": 277,
+        "conversion_rate": 9.01
+      },
+      {
+        "touch_order": 5,
+        "total_touches": 811,
+        "conversions": 283,
+        "conversion_rate": 34.9
+      },
+      {
+        "touch_order": 6,
+        "total_touches": 524,
+        "conversions": 268,
+        "conversion_rate": 51.15
+      },
+      {
+        "touch_order": 7,
+        "total_touches": 258,
+        "conversions": 258,
+        "conversion_rate": 100.0
+      }
+    ],
+    "Q4_每日趋势": [
+      {
+        "date": "2026-03-20",
+        "total_spend": 12722.7,
+        "total_clicks": 131,
+        "total_impressions": 3039,
+        "total_conversions": 0,
+        "total_revenue": 0.0
+      },
+      {
+        "date": "2026-03-21",
+        "total_spend": 12849.9,
+        "total_clicks": 211,
+        "total_impressions": 6562,
+        "total_conversions": 4,
+        "total_revenue": 2665.856616499208
+      },
+      {
+        "date": "2026-03-22",
+        "total_spend": 12911.2,
+        "total_clicks": 263,
+        "total_impressions": 9052,
+        "total_conversions": 4,
+        "total_revenue": 3157.563857718073
+      },
+      {
+        "date": "2026-03-23",
+        "total_spend": 12905.2,
+        "total_clicks": 276,
+        "total_impressions": 7695,
+        "total_conversions": 10,
+        "total_revenue": 5031.778939602921
+      },
+      {
+        "date": "2026-03-24",
+        "total_spend": 12975.2,
+        "total_clicks": 298,
+        "total_impressions": 10123,
+        "total_conversions": 9,
+        "total_revenue": 3735.4986945048126
+      },
+      {
+        "date": "2026-03-25",
+        "total_spend": 12972.3,
+        "total_clicks": 300,
+        "total_impressions": 8352,
+        "total_conversions": 8,
+        "total_revenue": 3855.588290434744
+      },
+      {
+        "date": "2026-03-26",
+        "total_spend": 12876.1,
+        "total_clicks": 284,
+        "total_impressions": 9318,
+        "total_conversions": 12,
+        "total_revenue": 5832.731726558022
+      },
+      {
+        "date": "2026-03-27",
+        "total_spend": 12952.9,
+        "total_clicks": 277,
+        "total_impressions": 7341,
+        "total_conversions": 7,
+        "total_revenue": 5224.759777761907
+      },
+      {
+        "date": "2026-03-28",
+        "total_spend": 12939.7,
+        "total_clicks": 258,
+        "total_impressions": 8891,
+        "total_conversions": 13,
+        "total_revenue": 7608.729949411951
+      },
+      {
+        "date": "2026-03-29",
+        "total_spend": 12961.7,
+        "total_clicks": 309,
+        "total_impressions": 7515,
+        "total_conversions": 18,
+        "total_revenue": 7502.800165054889
+      },
+      {
+        "date": "2026-03-30",
+        "total_spend": 12934.7,
+        "total_clicks": 283,
+        "total_impressions": 8785,
+        "total_conversions": 13,
+        "total_revenue": 9597.346631932965
+      },
+      {
+        "date": "2026-03-31",
+        "total_spend": 13017.1,
+        "total_clicks": 333,
+        "total_impressions": 9662,
+        "total_conversions": 11,
+        "total_revenue": 5845.289695210919
+      },
+      {
+        "date": "2026-04-01",
+        "total_spend": 12967.8,
+        "total_clicks": 303,
+        "total_impressions": 8084,
+        "total_conversions": 15,
+        "total_revenue": 7056.177534535926
+      },
+      {
+        "date": "2026-04-02",
+        "total_spend": 12989.0,
+        "total_clicks": 333,
+        "total_impressions": 9263,
+        "total_conversions": 11,
+        "total_revenue": 5358.478116740758
+      },
+      {
+        "date": "2026-04-03",
+        "total_spend": 12965.3,
+        "total_clicks": 302,
+        "total_impressions": 8463,
+        "total_conversions": 14,
+        "total_revenue": 7229.3912958519295
+      },
+      {
+        "date": "2026-04-04",
+        "total_spend": 13028.5,
+        "total_clicks": 334,
+        "total_impressions": 9937,
+        "total_conversions": 15,
+        "total_revenue": 9303.669706740147
+      },
+      {
+        "date": "2026-04-05",
+        "total_spend": 13017.3,
+        "total_clicks": 329,
+        "total_impressions": 10507,
+        "total_conversions": 14,
+        "total_revenue": 6893.618079425282
+      },
+      {
+        "date": "2026-04-06",
+        "total_spend": 12956.0,
+        "total_clicks": 307,
+        "total_impressions": 10492,
+        "total_conversions": 14,
+        "total_revenue": 7325.160681395615
+      },
+      {
+        "date": "2026-04-07",
+        "total_spend": 12919.9,
+        "total_clicks": 294,
+        "total_impressions": 5576,
+        "total_conversions": 18,
+        "total_revenue": 8369.211902709607
+      },
+      {
+        "date": "2026-04-08",
+        "total_spend": 12944.8,
+        "total_clicks": 318,
+        "total_impressions": 11368,
+        "total_conversions": 13,
+        "total_revenue": 7699.275833663295
+      },
+      {
+        "date": "2026-04-09",
+        "total_spend": 12909.0,
+        "total_clicks": 279,
+        "total_impressions": 7625,
+        "total_conversions": 16,
+        "total_revenue": 8280.219563708271
+      },
+      {
+        "date": "2026-04-10",
+        "total_spend": 12903.9,
+        "total_clicks": 299,
+        "total_impressions": 7105,
+        "total_conversions": 24,
+        "total_revenue": 13686.78234740215
+      },
+      {
+        "date": "2026-04-11",
+        "total_spend": 12960.3,
+        "total_clicks": 310,
+        "total_impressions": 9629,
+        "total_conversions": 20,
+        "total_revenue": 9330.188551328225
+      },
+      {
+        "date": "2026-04-12",
+        "total_spend": 12962.1,
+        "total_clicks": 294,
+        "total_impressions": 9510,
+        "total_conversions": 10,
+        "total_revenue": 4917.995936404284
+      },
+      {
+        "date": "2026-04-13",
+        "total_spend": 12956.0,
+        "total_clicks": 331,
+        "total_impressions": 9964,
+        "total_conversions": 20,
+        "total_revenue": 9225.635504667953
+      },
+      {
+        "date": "2026-04-14",
+        "total_spend": 12889.8,
+        "total_clicks": 283,
+        "total_impressions": 6801,
+        "total_conversions": 14,
+        "total_revenue": 7526.553163566435
+      },
+      {
+        "date": "2026-04-15",
+        "total_spend": 12957.3,
+        "total_clicks": 321,
+        "total_impressions": 8697,
+        "total_conversions": 15,
+        "total_revenue": 6823.109610775223
+      },
+      {
+        "date": "2026-04-16",
+        "total_spend": 13021.9,
+        "total_clicks": 358,
+        "total_impressions": 7255,
+        "total_conversions": 10,
+        "total_revenue": 5247.6484049373175
+      },
+      {
+        "date": "2026-04-17",
+        "total_spend": 12985.5,
+        "total_clicks": 300,
+        "total_impressions": 9090,
+        "total_conversions": 6,
+        "total_revenue": 2885.6080728532943
+      },
+      {
+        "date": "2026-04-18",
+        "total_spend": 12975.3,
+        "total_clicks": 299,
+        "total_impressions": 7180,
+        "total_conversions": 18,
+        "total_revenue": 8693.493785323119
+      },
+      {
+        "date": "2026-04-19",
+        "total_spend": 12967.2,
+        "total_clicks": 329,
+        "total_impressions": 10984,
+        "total_conversions": 15,
+        "total_revenue": 10280.696732946566
+      },
+      {
+        "date": "2026-04-20",
+        "total_spend": 12954.0,
+        "total_clicks": 338,
+        "total_impressions": 9923,
+        "total_conversions": 13,
+        "total_revenue": 9397.005964450776
+      },
+      {
+        "date": "2026-04-21",
+        "total_spend": 12937.9,
+        "total_clicks": 290,
+        "total_impressions": 9436,
+        "total_conversions": 15,
+        "total_revenue": 8422.253523817864
+      },
+      {
+        "date": "2026-04-22",
+        "total_spend": 12912.2,
+        "total_clicks": 278,
+        "total_impressions": 7572,
+        "total_conversions": 13,
+        "total_revenue": 6207.765587436484
+      },
+      {
+        "date": "2026-04-23",
+        "total_spend": 12945.9,
+        "total_clicks": 285,
+        "total_impressions": 8513,
+        "total_conversions": 15,
+        "total_revenue": 7082.9392452855955
+      },
+      {
+        "date": "2026-04-24",
+        "total_spend": 12982.1,
+        "total_clicks": 310,
+        "total_impressions": 7739,
+        "total_conversions": 10,
+        "total_revenue": 4615.026124090566
+      },
+      {
+        "date": "2026-04-25",
+        "total_spend": 12980.0,
+        "total_clicks": 328,
+        "total_impressions": 12510,
+        "total_conversions": 15,
+        "total_revenue": 8300.970928234627
+      },
+      {
+        "date": "2026-04-26",
+        "total_spend": 13004.8,
+        "total_clicks": 337,
+        "total_impressions": 9973,
+        "total_conversions": 19,
+        "total_revenue": 10628.785832172744
+      },
+      {
+        "date": "2026-04-27",
+        "total_spend": 13069.8,
+        "total_clicks": 323,
+        "total_impressions": 11038,
+        "total_conversions": 12,
+        "total_revenue": 5866.26263477791
+      },
+      {
+        "date": "2026-04-28",
+        "total_spend": 12912.2,
+        "total_clicks": 263,
+        "total_impressions": 7057,
+        "total_conversions": 10,
+        "total_revenue": 8384.015399911252
+      },
+      {
+        "date": "2026-04-29",
+        "total_spend": 12948.8,
+        "total_clicks": 288,
+        "total_impressions": 7169,
+        "total_conversions": 10,
+        "total_revenue": 8141.572076560042
+      },
+      {
+        "date": "2026-04-30",
+        "total_spend": 12918.0,
+        "total_clicks": 297,
+        "total_impressions": 9114,
+        "total_conversions": 11,
+        "total_revenue": 5293.508340279283
+      },
+      {
+        "date": "2026-05-01",
+        "total_spend": 12983.0,
+        "total_clicks": 313,
+        "total_impressions": 11193,
+        "total_conversions": 12,
+        "total_revenue": 4535.500854414264
+      },
+      {
+        "date": "2026-05-02",
+        "total_spend": 12905.0,
+        "total_clicks": 286,
+        "total_impressions": 8771,
+        "total_conversions": 14,
+        "total_revenue": 7479.394852497968
+      },
+      {
+        "date": "2026-05-03",
+        "total_spend": 12964.7,
+        "total_clicks": 310,
+        "total_impressions": 9454,
+        "total_conversions": 11,
+        "total_revenue": 6311.884161950518
+      },
+      {
+        "date": "2026-05-04",
+        "total_spend": 12961.1,
+        "total_clicks": 332,
+        "total_impressions": 11542,
+        "total_conversions": 20,
+        "total_revenue": 9612.190536203689
+      },
+      {
+        "date": "2026-05-05",
+        "total_spend": 12969.2,
+        "total_clicks": 313,
+        "total_impressions": 8065,
+        "total_conversions": 22,
+        "total_revenue": 12203.177704157364
+      },
+      {
+        "date": "2026-05-06",
+        "total_spend": 13023.5,
+        "total_clicks": 341,
+        "total_impressions": 12173,
+        "total_conversions": 10,
+        "total_revenue": 5618.299337108195
+      },
+      {
+        "date": "2026-05-07",
+        "total_spend": 12977.4,
+        "total_clicks": 313,
+        "total_impressions": 10761,
+        "total_conversions": 16,
+        "total_revenue": 8377.35316918502
+      },
+      {
+        "date": "2026-05-08",
+        "total_spend": 12958.3,
+        "total_clicks": 296,
+        "total_impressions": 8833,
+        "total_conversions": 18,
+        "total_revenue": 8933.841590054639
+      },
+      {
+        "date": "2026-05-09",
+        "total_spend": 12889.8,
+        "total_clicks": 259,
+        "total_impressions": 7688,
+        "total_conversions": 17,
+        "total_revenue": 8143.637839937675
+      },
+      {
+        "date": "2026-05-10",
+        "total_spend": 12859.2,
+        "total_clicks": 261,
+        "total_impressions": 8502,
+        "total_conversions": 13,
+        "total_revenue": 9268.040739042177
+      },
+      {
+        "date": "2026-05-11",
+        "total_spend": 12891.8,
+        "total_clicks": 262,
+        "total_impressions": 8291,
+        "total_conversions": 8,
+        "total_revenue": 4268.331769260449
+      },
+      {
+        "date": "2026-05-12",
+        "total_spend": 12957.7,
+        "total_clicks": 301,
+        "total_impressions": 6459,
+        "total_conversions": 15,
+        "total_revenue": 6978.408325839415
+      },
+      {
+        "date": "2026-05-13",
+        "total_spend": 12987.0,
+        "total_clicks": 304,
+        "total_impressions": 7783,
+        "total_conversions": 12,
+        "total_revenue": 7872.244134218243
+      },
+      {
+        "date": "2026-05-14",
+        "total_spend": 13020.0,
+        "total_clicks": 339,
+        "total_impressions": 7423,
+        "total_conversions": 13,
+        "total_revenue": 8759.918433852345
+      },
+      {
+        "date": "2026-05-15",
+        "total_spend": 13082.2,
+        "total_clicks": 384,
+        "total_impressions": 12063,
+        "total_conversions": 29,
+        "total_revenue": 14348.79977213279
+      },
+      {
+        "date": "2026-05-16",
+        "total_spend": 12978.6,
+        "total_clicks": 309,
+        "total_impressions": 9549,
+        "total_conversions": 11,
+        "total_revenue": 7139.45128346105
+      },
+      {
+        "date": "2026-05-17",
+        "total_spend": 13058.8,
+        "total_clicks": 371,
+        "total_impressions": 13234,
+        "total_conversions": 19,
+        "total_revenue": 9763.977101350141
+      },
+      {
+        "date": "2026-05-18",
+        "total_spend": 12964.0,
+        "total_clicks": 301,
+        "total_impressions": 10079,
+        "total_conversions": 26,
+        "total_revenue": 17218.18058571119
+      },
+      {
+        "date": "2026-05-19",
+        "total_spend": 12966.8,
+        "total_clicks": 312,
+        "total_impressions": 11156,
+        "total_conversions": 15,
+        "total_revenue": 7094.840506548891
+      },
+      {
+        "date": "2026-05-20",
+        "total_spend": 12963.2,
+        "total_clicks": 314,
+        "total_impressions": 7501,
+        "total_conversions": 15,
+        "total_revenue": 7397.5735087726825
+      },
+      {
+        "date": "2026-05-21",
+        "total_spend": 12915.9,
+        "total_clicks": 298,
+        "total_impressions": 8780,
+        "total_conversions": 15,
+        "total_revenue": 7159.094280376154
+      },
+      {
+        "date": "2026-05-22",
+        "total_spend": 12989.0,
+        "total_clicks": 316,
+        "total_impressions": 7851,
+        "total_conversions": 19,
+        "total_revenue": 11769.795829782963
+      },
+      {
+        "date": "2026-05-23",
+        "total_spend": 13044.5,
+        "total_clicks": 357,
+        "total_impressions": 10444,
+        "total_conversions": 19,
+        "total_revenue": 10827.713281383361
+      },
+      {
+        "date": "2026-05-24",
+        "total_spend": 13014.7,
+        "total_clicks": 340,
+        "total_impressions": 11142,
+        "total_conversions": 22,
+        "total_revenue": 13596.179294401723
+      },
+      {
+        "date": "2026-05-25",
+        "total_spend": 13013.4,
+        "total_clicks": 313,
+        "total_impressions": 9244,
+        "total_conversions": 15,
+        "total_revenue": 8461.517264624583
+      },
+      {
+        "date": "2026-05-26",
+        "total_spend": 12992.8,
+        "total_clicks": 325,
+        "total_impressions": 11164,
+        "total_conversions": 22,
+        "total_revenue": 11931.961115012165
+      },
+      {
+        "date": "2026-05-27",
+        "total_spend": 12952.5,
+        "total_clicks": 319,
+        "total_impressions": 9216,
+        "total_conversions": 13,
+        "total_revenue": 7337.874630839285
+      },
+      {
+        "date": "2026-05-28",
+        "total_spend": 13036.3,
+        "total_clicks": 355,
+        "total_impressions": 12623,
+        "total_conversions": 16,
+        "total_revenue": 8960.098132315967
+      },
+      {
+        "date": "2026-05-29",
+        "total_spend": 12948.3,
+        "total_clicks": 312,
+        "total_impressions": 9542,
+        "total_conversions": 18,
+        "total_revenue": 8114.230159886618
+      },
+      {
+        "date": "2026-05-30",
+        "total_spend": 13030.5,
+        "total_clicks": 325,
+        "total_impressions": 7896,
+        "total_conversions": 9,
+        "total_revenue": 4231.4029228969885
+      },
+      {
+        "date": "2026-05-31",
+        "total_spend": 12999.2,
+        "total_clicks": 320,
+        "total_impressions": 8165,
+        "total_conversions": 11,
+        "total_revenue": 5588.574594747591
+      },
+      {
+        "date": "2026-06-01",
+        "total_spend": 13040.0,
+        "total_clicks": 328,
+        "total_impressions": 11011,
+        "total_conversions": 17,
+        "total_revenue": 9212.46132030947
+      },
+      {
+        "date": "2026-06-02",
+        "total_spend": 13046.7,
+        "total_clicks": 321,
+        "total_impressions": 8822,
+        "total_conversions": 11,
+        "total_revenue": 5533.112115937339
+      },
+      {
+        "date": "2026-06-03",
+        "total_spend": 12940.4,
+        "total_clicks": 317,
+        "total_impressions": 11075,
+        "total_conversions": 17,
+        "total_revenue": 11326.717537641152
+      },
+      {
+        "date": "2026-06-04",
+        "total_spend": 12994.1,
+        "total_clicks": 333,
+        "total_impressions": 11084,
+        "total_conversions": 11,
+        "total_revenue": 5359.603653513175
+      },
+      {
+        "date": "2026-06-05",
+        "total_spend": 13005.5,
+        "total_clicks": 335,
+        "total_impressions": 10272,
+        "total_conversions": 17,
+        "total_revenue": 8798.866711421515
+      },
+      {
+        "date": "2026-06-06",
+        "total_spend": 12967.8,
+        "total_clicks": 326,
+        "total_impressions": 10217,
+        "total_conversions": 22,
+        "total_revenue": 12825.550382230123
+      },
+      {
+        "date": "2026-06-07",
+        "total_spend": 12933.0,
+        "total_clicks": 301,
+        "total_impressions": 8585,
+        "total_conversions": 19,
+        "total_revenue": 9231.959491458581
+      },
+      {
+        "date": "2026-06-08",
+        "total_spend": 12939.3,
+        "total_clicks": 325,
+        "total_impressions": 11572,
+        "total_conversions": 18,
+        "total_revenue": 11584.052958170261
+      },
+      {
+        "date": "2026-06-09",
+        "total_spend": 12927.2,
+        "total_clicks": 294,
+        "total_impressions": 9678,
+        "total_conversions": 12,
+        "total_revenue": 5788.660723729042
+      },
+      {
+        "date": "2026-06-10",
+        "total_spend": 12959.6,
+        "total_clicks": 311,
+        "total_impressions": 10820,
+        "total_conversions": 11,
+        "total_revenue": 7293.787570108468
+      },
+      {
+        "date": "2026-06-11",
+        "total_spend": 12957.6,
+        "total_clicks": 274,
+        "total_impressions": 9139,
+        "total_conversions": 15,
+        "total_revenue": 8241.602908275943
+      },
+      {
+        "date": "2026-06-12",
+        "total_spend": 12981.3,
+        "total_clicks": 312,
+        "total_impressions": 9693,
+        "total_conversions": 13,
+        "total_revenue": 7245.283714793742
+      },
+      {
+        "date": "2026-06-13",
+        "total_spend": 12965.7,
+        "total_clicks": 302,
+        "total_impressions": 8569,
+        "total_conversions": 14,
+        "total_revenue": 7679.74561081766
+      },
+      {
+        "date": "2026-06-14",
+        "total_spend": 12927.5,
+        "total_clicks": 293,
+        "total_impressions": 8396,
+        "total_conversions": 19,
+        "total_revenue": 10198.124275085793
+      },
+      {
+        "date": "2026-06-15",
+        "total_spend": 12916.1,
+        "total_clicks": 286,
+        "total_impressions": 9938,
+        "total_conversions": 16,
+        "total_revenue": 9767.914513379914
+      },
+      {
+        "date": "2026-06-16",
+        "total_spend": 12844.8,
+        "total_clicks": 271,
+        "total_impressions": 7016,
+        "total_conversions": 14,
+        "total_revenue": 6857.508978548579
+      },
+      {
+        "date": "2026-06-17",
+        "total_spend": 12960.4,
+        "total_clicks": 295,
+        "total_impressions": 8823,
+        "total_conversions": 15,
+        "total_revenue": 9429.61248686509
+      },
+      {
+        "date": "2026-06-18",
+        "total_spend": 13040.2,
+        "total_clicks": 401,
+        "total_impressions": 14807,
+        "total_conversions": 70,
+        "total_revenue": 38452.106571482436
+      }
+    ],
+    "Q5_路径长度分布": [
+      {
+        "path_length": 1,
+        "user_count": 2172,
+        "conversions": 0,
+        "conversion_rate": 0.0
+      },
+      {
+        "path_length": 2,
+        "user_count": 2174,
+        "conversions": 0,
+        "conversion_rate": 0.0
+      },
+      {
+        "path_length": 3,
+        "user_count": 2419,
+        "conversions": 274,
+        "conversion_rate": 11.33
+      },
+      {
+        "path_length": 4,
+        "user_count": 2372,
+        "conversions": 277,
+        "conversion_rate": 11.68
+      },
+      {
+        "path_length": 5,
+        "user_count": 304,
+        "conversions": 283,
+        "conversion_rate": 93.09
+      },
+      {
+        "path_length": 6,
+        "user_count": 283,
+        "conversions": 268,
+        "conversion_rate": 94.7
+      },
+      {
+        "path_length": 7,
+        "user_count": 276,
+        "conversions": 258,
+        "conversion_rate": 93.48
+      }
+    ],
+    "Q6_渠道交互矩阵": [
+      {
+        "from_channel": "Affiliate",
+        "to_channel": "Direct",
+        "transitions": 770
+      },
+      {
+        "from_channel": "Affiliate",
+        "to_channel": "Affiliate",
+        "transitions": 757
+      },
+      {
+        "from_channel": "Affiliate",
+        "to_channel": "Search Ads",
+        "transitions": 752
+      },
+      {
+        "from_channel": "Direct",
+        "to_channel": "Direct",
+        "transitions": 732
+      },
+      {
+        "from_channel": "Search Ads",
+        "to_channel": "Content",
+        "transitions": 659
+      },
+      {
+        "from_channel": "Search Ads",
+        "to_channel": "Search Ads",
+        "transitions": 627
+      },
+      {
+        "from_channel": "Search Ads",
+        "to_channel": "Email",
+        "transitions": 626
+      },
+      {
+        "from_channel": "Search Ads",
+        "to_channel": "Affiliate",
+        "transitions": 623
+      },
+      {
+        "from_channel": "Search Ads",
+        "to_channel": "Social Ads",
+        "transitions": 608
+      },
+      {
+        "from_channel": "Search Ads",
+        "to_channel": "Direct",
+        "transitions": 605
+      },
+      {
+        "from_channel": "Search Ads",
+        "to_channel": "Organic",
+        "transitions": 546
+      },
+      {
+        "from_channel": "Direct",
+        "to_channel": "Search Ads",
+        "transitions": 522
+      },
+      {
+        "from_channel": "Direct",
+        "to_channel": "Email",
+        "transitions": 484
+      },
+      {
+        "from_channel": "Social Ads",
+        "to_channel": "Direct",
+        "transitions": 454
+      },
+      {
+        "from_channel": "Social Ads",
+        "to_channel": "Social Ads",
+        "transitions": 454
+      },
+      {
+        "from_channel": "Content",
+        "to_channel": "Affiliate",
+        "transitions": 451
+      },
+      {
+        "from_channel": "Content",
+        "to_channel": "Content",
+        "transitions": 450
+      },
+      {
+        "from_channel": "Social Ads",
+        "to_channel": "Email",
+        "transitions": 432
+      },
+      {
+        "from_channel": "Content",
+        "to_channel": "Organic",
+        "transitions": 431
+      },
+      {
+        "from_channel": "Social Ads",
+        "to_channel": "Organic",
+        "transitions": 428
+      }
+    ],
+    "Q7_高价值用户渠道": [
+      {
+        "channel": "Direct",
+        "user_count": 329,
+        "avg_revenue": 533.7781673000397,
+        "total_revenue": 175613.01704171306
+      },
+      {
+        "channel": "Search Ads",
+        "user_count": 281,
+        "avg_revenue": 563.4824948716583,
+        "total_revenue": 158338.581058936
+      },
+      {
+        "channel": "Email",
+        "user_count": 213,
+        "avg_revenue": 570.0446972431658,
+        "total_revenue": 121419.52051279432
+      },
+      {
+        "channel": "Affiliate",
+        "user_count": 181,
+        "avg_revenue": 569.1148893612904,
+        "total_revenue": 103009.79497439355
+      },
+      {
+        "channel": "Content",
+        "user_count": 132,
+        "avg_revenue": 528.6278715349199,
+        "total_revenue": 69778.87904260942
+      },
+      {
+        "channel": "Organic",
+        "user_count": 106,
+        "avg_revenue": 586.9313918071449,
+        "total_revenue": 62214.72753155736
+      },
+      {
+        "channel": "Social Ads",
+        "user_count": 95,
+        "avg_revenue": 531.0843144013191,
+        "total_revenue": 50453.00986812532
+      }
+    ]
   },
   "chart_paths": {
     "attribution_comparison": "reports\\charts\\01_attribution_comparison.png",

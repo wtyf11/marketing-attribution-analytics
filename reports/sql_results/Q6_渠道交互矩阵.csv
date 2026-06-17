@@ -1,0 +1,21 @@
+from_channel,to_channel,transitions
+Affiliate,Direct,770
+Affiliate,Affiliate,757
+Affiliate,Search Ads,752
+Direct,Direct,732
+Search Ads,Content,659
+Search Ads,Search Ads,627
+Search Ads,Email,626
+Search Ads,Affiliate,623
+Search Ads,Social Ads,608
+Search Ads,Direct,605
+Search Ads,Organic,546
+Direct,Search Ads,522
+Direct,Email,484
+Social Ads,Direct,454
+Social Ads,Social Ads,454
+Content,Affiliate,451
+Content,Content,450
+Social Ads,Email,432
+Content,Organic,431
+Social Ads,Organic,428
