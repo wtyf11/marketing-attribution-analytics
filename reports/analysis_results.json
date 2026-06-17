@@ -1,0 +1,190 @@
+{
+  "attribution_comparison": {
+    "First Touch": {
+      "Search Ads": 0.2809,
+      "Direct": NaN,
+      "Content": 0.2162,
+      "Social Ads": 0.2566,
+      "Affiliate": 0.1118,
+      "Email": NaN,
+      "Organic": 0.1346
+    },
+    "Last Touch": {
+      "Search Ads": 0.2081,
+      "Direct": 0.2493,
+      "Content": 0.0978,
+      "Social Ads": 0.0713,
+      "Affiliate": 0.136,
+      "Email": 0.1581,
+      "Organic": 0.0794
+    },
+    "Linear": {
+      "Search Ads": 0.2227,
+      "Direct": 0.1675,
+      "Content": 0.1353,
+      "Social Ads": 0.1232,
+      "Affiliate": 0.1352,
+      "Email": 0.122,
+      "Organic": 0.0941
+    },
+    "Time Decay": {
+      "Search Ads": 0.2159,
+      "Direct": 0.1848,
+      "Content": 0.1277,
+      "Social Ads": 0.1146,
+      "Affiliate": 0.1341,
+      "Email": 0.1301,
+      "Organic": 0.0928
+    },
+    "Position Based": {
+      "Search Ads": 0.2348,
+      "Direct": 0.1389,
+      "Content": 0.15,
+      "Social Ads": 0.1518,
+      "Affiliate": 0.1275,
+      "Email": 0.0926,
+      "Organic": 0.1044
+    },
+    "Markov Chain": {
+      "Search Ads": 1.0,
+      "Direct": 0.0,
+      "Content": 0.0,
+      "Social Ads": 0.0,
+      "Affiliate": 0.0,
+      "Email": 0.0,
+      "Organic": 0.0
+    },
+    "Average": {
+      "Search Ads": 0.3604,
+      "Direct": 0.1481,
+      "Content": 0.1212,
+      "Social Ads": 0.1196,
+      "Affiliate": 0.1074,
+      "Email": 0.1006,
+      "Organic": 0.0842
+    }
+  },
+  "attribution_insights": {
+    "best_by_model": {
+      "First Touch": "Search Ads",
+      "Last Touch": "Direct",
+      "Linear": "Search Ads",
+      "Time Decay": "Search Ads",
+      "Position Based": "Search Ads",
+      "Markov Chain": "Search Ads"
+    },
+    "most_variable_channel": "Search Ads",
+    "first_vs_last_diff": {
+      "Affiliate": -0.024264705882352924,
+      "Search Ads": 0.07279411764705881,
+      "Direct": -0.24926470588235294,
+      "Social Ads": 0.1852941176470588,
+      "Email": -0.15808823529411764,
+      "Content": 0.11838235294117648,
+      "Organic": 0.05514705882352941
+    },
+    "recommendations": [
+      "【Social Ads】首次触点归因高(25.7%)但末次触点低(7.1%)：建议加强该渠道的再营销投放，提高转化收口能力",
+      "【Search Ads】马尔可夫链归因最高(100.0%)：该渠道是转化路径的关键节点，应重点投入"
+    ]
+  },
+  "channel_metrics": "[{'channel': np.str_('Affiliate'), 'touchpoints': 3543, 'conversions': 185, 'revenue': 103319.48424260983, 'reach_users': 2672, 'spend': 199715.0, 'clicks': 3543, 'impressions': 105070, 'ctr': 0.03372037689159608, 'cvr': 0.052215636466271524, 'cpa': 1079.5405405405406, 'roas': 0.5173346230508967, 'avg_order_value': 558.4836986087018, 'profit': 51659.74212130492, 'net_profit': -148055.2578786951, 'roi': -0.7413326884745517}, {'channel': np.str_('Content'), 'touchpoints': 4266, 'conversions': 133, 'revenue': 69872.30638657825, 'reach_users': 3554, 'spend': 182000.0, 'clicks': 4266, 'impressions': 127087, 'ctr': 0.03356755608362775, 'cvr': 0.031176746366619785, 'cpa': 1368.421052631579, 'roas': 0.3839137713548255, 'avg_order_value': 525.3556871171297, 'profit': 34936.15319328912, 'net_profit': -147063.84680671088, 'roi': -0.8080431143225872}, {'channel': np.str_('Direct'), 'touchpoints': 3629, 'conversions': 339, 'revenue': 176434.75717546235, 'reach_users': 2787, 'spend': 0.0, 'clicks': 3629, 'impressions': 118164, 'ctr': 0.03071155343421008, 'cvr': 0.09341416368145494, 'cpa': 0.0, 'roas': 0.0, 'avg_order_value': 520.4565108420718, 'profit': 88217.37858773117, 'net_profit': 88217.37858773117, 'roi': 0.0}, {'channel': np.str_('Email'), 'touchpoints': 2561, 'conversions': 215, 'revenue': 121589.83620012974, 'reach_users': 2189, 'spend': 46268.3, 'clicks': 2561, 'impressions': 79914, 'ctr': 0.03204695047175714, 'cvr': 0.08395158141351035, 'cpa': 215.20139534883722, 'roas': 2.62792962352474, 'avg_order_value': 565.5341218610686, 'profit': 60794.91810006487, 'net_profit': 14526.618100064865, 'roi': 0.31396481176237}, {'channel': np.str_('Organic'), 'touchpoints': 3317, 'conversions': 108, 'revenue': 62345.806078514666, 'reach_users': 2815, 'spend': 0.0, 'clicks': 3317, 'impressions': 98328, 'ctr': 0.033734033032300055, 'cvr': 0.03255954175459753, 'cpa': 0.0, 'roas': 0.0, 'avg_order_value': 577.2759822084691, 'profit': 31172.903039257333, 'net_profit': 31172.903039257333, 'roi': 0.0}, {'channel': np.str_('Search Ads'), 'touchpoints': 6366, 'conversions': 283, 'revenue': 158507.6300285181, 'reach_users': 5033, 'spend': 470915.0, 'clicks': 6366, 'impressions': 185036, 'ctr': 0.034404115955814, 'cvr': 0.04445491674520892, 'cpa': 1664.0106007067138, 'roas': 0.33659499066395865, 'avg_order_value': 560.0976326096046, 'profit': 79253.81501425905, 'net_profit': -391661.1849857409, 'roi': -0.8317025046680206}, {'channel': np.str_('Social Ads'), 'touchpoints': 4227, 'conversions': 97, 'revenue': 50591.3039506044, 'reach_users': 3583, 'spend': 280608.6, 'clicks': 4227, 'impressions': 126024, 'ctr': 0.03354123024185869, 'cvr': 0.02294771705701443, 'cpa': 2892.8721649484532, 'roas': 0.18029135226291854, 'avg_order_value': 521.5598345423134, 'profit': 25295.6519753022, 'net_profit': -255312.94802469778, 'roi': -0.9098543238685407}]",
+  "funnel_analysis": {
+    "impressions": "839623",
+    "clicks": "27909",
+    "touchpoints": 27909,
+    "reach_users": 10000,
+    "converted_users": 1360,
+    "ctr": 0.033239918391944956,
+    "click_to_reach": 0.35830735605001973,
+    "reach_to_convert": 0.136,
+    "overall_cv_rate": 0.0016197745893097258,
+    "by_channel": "      channel  impressions  clicks  touchpoints  reach_users  conversions\n0   Affiliate       105070    3543         3543         2672          185\n1  Search Ads       185036    6366         6366         5033          283\n2      Direct       118164    3629         3629         2787          339\n3  Social Ads       126024    4227         4227         3583           97\n4       Email        79914    2561         2561         2189          215\n5     Content       127087    4266         4266         3554          133\n6     Organic        98328    3317         3317         2815          108"
+  },
+  "budget_optimization": {
+    "total_budget": 1179506.9,
+    "current_allocation": {
+      "Affiliate": {
+        "spend": 199715.0,
+        "pct": 0.16932075598709936,
+        "roas": 0.5173346230508967,
+        "cvr": 0.052215636466271524
+      },
+      "Content": {
+        "spend": 182000.0,
+        "pct": 0.15430176796761427,
+        "roas": 0.3839137713548255,
+        "cvr": 0.031176746366619785
+      },
+      "Email": {
+        "spend": 46268.3,
+        "pct": 0.039226815883824,
+        "roas": 2.62792962352474,
+        "cvr": 0.08395158141351035
+      },
+      "Search Ads": {
+        "spend": 470915.0,
+        "pct": 0.3992473464970828,
+        "roas": 0.33659499066395865,
+        "cvr": 0.04445491674520892
+      },
+      "Social Ads": {
+        "spend": 280608.6,
+        "pct": 0.23790331366437958,
+        "roas": 0.18029135226291854,
+        "cvr": 0.02294771705701443
+      }
+    },
+    "optimal_allocation": {},
+    "recommendations": [
+      {
+        "type": "decrease",
+        "channels": [
+          "Affiliate",
+          "Content",
+          "Direct",
+          "Email",
+          "Organic",
+          "Search Ads",
+          "Social Ads"
+        ],
+        "reason": "这些渠道 ROAS < 3.0，表现不佳，建议优化或减少预算"
+      }
+    ]
+  },
+  "summary": {
+    "total_spend": 1179506.9,
+    "total_revenue": 742661.1240624172,
+    "total_conversions": "1360",
+    "overall_roas": 0.6296369474925643,
+    "overall_cpa": 867.2844852941175,
+    "best_channel": {
+      "name": "Email",
+      "roas": 2.62792962352474,
+      "cvr": 0.08395158141351035
+    },
+    "worst_channel": {
+      "name": "Direct",
+      "roas": 0.0,
+      "cvr": 0.09341416368145494
+    },
+    "funnel_metrics": {
+      "impressions": "839623",
+      "clicks": "27909",
+      "reach_users": 10000,
+      "conversions": 1360,
+      "ctr": 0.033239918391944956,
+      "overall_cv_rate": 0.0016197745893097258
+    }
+  },
+  "chart_paths": {
+    "attribution_comparison": "reports\\charts\\01_attribution_comparison.png",
+    "sankey": "reports\\charts\\02_sankey_diagram.png",
+    "heatmap": "reports\\charts\\03_channel_heatmap.png",
+    "funnel": "reports\\charts\\04_funnel.png",
+    "roas": "reports\\charts\\05_roas_comparison.png",
+    "time_series": "reports\\charts\\06_time_series.png",
+    "position": "reports\\charts\\07_position_distribution.png",
+    "budget": "reports\\charts\\08_budget_allocation.png"
+  }
+}
